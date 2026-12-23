@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Evita Simaresi | Portfolio</title>
+  </head>
+  <body>
+    <script>
+      const repoBase = '/personal_website_restructure'
+      const path = window.location.pathname.startsWith(repoBase)
+        ? window.location.pathname.slice(repoBase.length)
+        : window.location.pathname
+      const query = window.location.search
+      const redirect = repoBase + '/?p=' + encodeURIComponent(path) + encodeURIComponent(query)
+      window.location.replace(redirect)
+    </script>
+  </body>
+</html>
